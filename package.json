@@ -1,0 +1,25 @@
+{
+  "name": "dominando_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:pw": "playwright test",
+    "test:cucumber": "cucumber-js --require cucumber/support/world.js --require cucumber/support/hooks.js --require cucumber/step-definitions/**/*.js cucumber/features/**/*.feature",
+    "test:cucumber:headed": "cross-env HEADED=true cucumber-js --require cucumber/support/world.js --require cucumber/support/hooks.js --require cucumber/step-definitions/**/*.js cucumber/features/**/*.feature"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.8.2",
+    "cucumber-html-report-generator": "^1.0.33"
+  }
+}
